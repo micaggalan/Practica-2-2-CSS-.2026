@@ -1,0 +1,27 @@
+body{
+    background-color: black;
+    color: rgb(216, 176, 174);
+}
+.tema-1{
+    color: rgb(119, 120, 170);
+}
+.tema-2{
+    color: rgb(221, 150, 145);
+    border: 2px solid brown;
+}
+.tema-3{
+    color: rgb(180, 161, 180);
+}
+p{
+    border: 1.5px dotted white;
+}
+#tema-especial{
+    border: 2px inset red;
+}
+.listas{
+    font-family:monospace;
+    font-size: 3vh;
+}
+.diferente{
+    background-color: rgb(12, 61, 36);
+}
